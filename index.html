@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner — Cyberpunk Platformer</title>
+    <meta name="description" content="A cyberpunk 2D platformer game built with Three.js. Navigate neon-lit platforms, fight enemies, and reach the portal.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HUD Overlay -->
+    <div id="hud">
+        <div id="health-container">
+            <span id="health-label">HP</span>
+            <div id="health-bar-bg">
+                <div id="health-bar-fill"></div>
+            </div>
+        </div>
+        <div id="score-container">
+            <span id="score-label">SCORE</span>
+            <span id="score-value">0</span>
+        </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="overlay">
+        <div class="overlay-content">
+            <h1 class="game-title">NEON<br>RUNNER</h1>
+            <p class="game-subtitle">A CYBERPUNK PLATFORMER</p>
+            <div class="controls-info">
+                <p><span class="key">A/D</span> or <span class="key">←/→</span> Move</p>
+                <p><span class="key">SPACE</span> Jump</p>
+                <p><span class="key">J</span> Attack</p>
+            </div>
+            <button id="start-btn" class="neon-btn">START GAME</button>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over-screen" class="overlay hidden">
+        <div class="overlay-content">
+            <h1 class="overlay-title game-over-title">GAME OVER</h1>
+            <p class="final-score">SCORE: <span id="final-score-value">0</span></p>
+            <button id="restart-btn" class="neon-btn">RESTART</button>
+        </div>
+    </div>
+
+    <!-- Level Complete Screen -->
+    <div id="level-complete-screen" class="overlay hidden">
+        <div class="overlay-content">
+            <h1 class="overlay-title level-complete-title">LEVEL COMPLETE</h1>
+            <p class="final-score">SCORE: <span id="complete-score-value">0</span></p>
+            <button id="play-again-btn" class="neon-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
